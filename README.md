@@ -39,7 +39,7 @@ I'm passionate about building robust web applications, desktop software, and mob
 ### 📫 Connect With Me
 
 - 💼 [Your Portfolio] *(coming soon)*
-- ✉️ dagimdanecho344@gmai.com
+- ✉️ dagimdanecho344@gmail.com
 - 🔗 [LinkedIn Profile]
 - 🐙 GitHub: [dagisho344](https://github.com/dagisho344)
 
