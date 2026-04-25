@@ -29,7 +29,7 @@ I'm passionate about building robust web applications, desktop software, and mob
 
 | Project | Description | Tech Stack |
 |--------|-------------|-----------|
-| [Project Name] | Brief description | MERN |
+| [E-Commerece Store] | Brief description | MERN |
 | [Project Name] | Brief description | Python, Django |
 | [Project Name] | Brief description | React Native, Node.js |
 | [Project Name] | Brief description | C++, Qt |
